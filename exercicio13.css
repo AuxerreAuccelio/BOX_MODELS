@@ -28,6 +28,7 @@ body {
     border-radius: 3px;
     margin: 10px;
     width: 15rem;
+    cursor: pointer;
 }
 
 .button:hover{
