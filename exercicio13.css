@@ -1,0 +1,36 @@
+*,
+*::before, 
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: grey;
+    
+}
+
+.card {
+    border: 1px solid black;
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px 2px grey;
+    background-color: white;
+    margin: 50px auto;
+    padding: 20px;
+    width: 300px;
+        
+}
+
+.button {
+    background-color: rgb(103, 155, 24);
+    color: white;
+    border-radius: 3px;
+    margin: 10px;
+    width: 15rem;
+}
+
+.button:hover{
+    background-color: rgb(132, 179, 63);
+    color: black;
+}
